@@ -7,7 +7,7 @@
 
 ## 📢 近期公告
 
-> 2026-11-30 更新了红杏云、特朗普云、快雷GO、糖果云和乌龟加速的价格、优惠及购买条件。官网打不开时，可使用表中对应的备用地址。
+> 2026-12-08 新增[飞喵云](#feimiaoyun)。100GB 月付 ¥9.88，偶尔使用可选 ¥25 的 100GB 不限时包。官网打不开时，可使用表中对应的备用地址。
 
 ---
 
@@ -30,7 +30,7 @@
   - [5. 宝可梦加速](#baokemeng)
   - [6. 渔云](#yuyun)
   - [7. 糖果云](#tangguo)
-  - [8. 万达云](#wandayun)
+  - [8. 飞喵云](#feimiaoyun)
   - [9. SSRDOG](#ssrdog)
   - [10. 乌龟加速](#wugui)
 - [总结与建议](#summary)
@@ -67,7 +67,7 @@
 | 5 | [宝可梦加速](https://go.clashshome.com/baokemeng) | ¥8.90 / 月 | IEPL/IPLC | 中级及以上解锁 | [备用地址](https://love.p6m6.com/#/register?code=74mX69ks) |
 | 6 | [渔云](https://go.clashshome.com/yuyunjc) | ¥9.00 / 月 | 赠送EMBY | 主流AI解锁 | [备用地址](https://cloudfisher.one/web/#/login?code=pCLOmZqp) |
 | 7 | [糖果云](https://go.clashshome.com/tangguoyun) | ¥28.80 / 月 | 专线与中转 | 200GB，500Mbps，包月赠 Emby | [备用地址](https://candytally.monster/?code=KnAaIUBM) |
-| 8 | [万达云](https://go.clashshome.com/wandayun) | ¥16.80 / 月 | IEPL专线 | 全流媒体解锁 | [备用地址](https://link.wdyserver.com/register?code=kfKBXYDH) |
+| 8 | [飞喵云](https://go.clashshome.com/feimiaoyun) | ¥9.88 / 月 | BGP + CN2 | 100GB，常规套餐不限设备，支持订阅导入 | [备用地址](https://www.fmyun.top/#/register?code=OUslHthj) |
 | 9 | [SSRDOG](https://go.clashshome.com/ssrdog) | ¥17.14 / 月 (¥205.7/年) | IEPL/IPLC专线 | 主流流媒体全解锁 | [备用地址](https://st2.hosbb.com/#/register?code=jqGZh87O) |
 | 10 | [乌龟加速](https://go.clashshome.com/wuguijiasu) | ¥28.80 / 月 | 已恢复 IEPL 专线 | 200GB，300Mbps，包月赠 Emby | [备用地址](https://wgjsq.monster/?code=NRNEFEMt) |
 
@@ -432,39 +432,28 @@
 
 ---
 
-<span id="wandayun"></span>
-### 8. 万达云机场
-**官网入口**：[万达云官网](https://go.clashshome.com/wandayun)，[备用地址](https://link.wdyserver.com/register?code=kfKBXYDH)   
-**优惠码**：无
+<span id="feimiaoyun"></span>
+### 8. 飞喵云
 
-**机场信息**
-- 开业时间：2023 年
-- 节点地区：台湾、韩国、印度、美国等
-- 节点数量：40-119 条线路
-- 协议：Trojan
-- 设备限制：5 - 50 台
-- 付款方式：支付宝 / 微信 / USDT
-- TG 频道：[点击加入](https://t.me/wandayunxyz)
-- 一键客户端：iOS / Windows / Android / Mac / Linux
+飞喵云适合预算在每月 10 元左右、手机和电脑都要用的读者。入门月付 ¥9.88，含 100GB，两台设备共用这份流量。已有 Clash 或 Shadowrocket 可以直接导入订阅，也可以使用官方客户端。
 
-**优势**：
-- 提供新疆专用IPV6套餐。
-- 常规套餐均赠送Emby账号。
-- IEPL专线加持，速度有保障。
+[飞喵云官网](https://go.clashshome.com/feimiaoyun) · [备用注册入口](https://www.fmyun.top/#/register?code=OUslHthj)
 
-**缺点**：
-- 仅支持官方客户端。
+**线路与使用条件**
 
-**使用体验**：
-封闭式客户端虽然限制了自由度，但也大大降低了被封锁的概率，非常稳定。
+- 2026 年成立，提供 BGP + CN2 线路，支持 VLESS、AnyTLS。40+ 个节点覆盖香港、台湾、日本、韩国、新加坡、美国等地区。
+- 常规套餐不限设备数量，支持支付宝、微信付款。暂时无优惠码，不支持免费试用和退款。
 
-**套餐一览**：
-- 🥉 150G 全中转套餐：¥16.80/月（包年仅需¥162）
-- 🥈 300G 全专线套餐：¥28.80/月（包年仅需¥320）
-- 🥇 600G 全专线套餐：¥48.00/月（包年仅需¥480）
-- 💎 1200G 全专线套餐：¥92.80/月（包年仅需¥928）
-- 🍈 新疆专用套餐：¥36.00/月（300GB，仅支持IPV6）
-- ⌛ 长效流量套餐-400G：¥350.00（一次性，永久有效）
+**套餐怎么选**
+
+| 方案 | 价格与流量 | 适合哪种用法 |
+|---|---|---|
+| 轻量月付 | 100GB ¥9.88，200GB ¥18 | 每 30 天重置流量。每月都用、经常超过 100GB，升到 200GB 每月多花 ¥8.12 |
+| 大流量月付 | 500GB ¥39，1000GB ¥58，2000GB ¥99 | 每月有较多视频或下载需求，可按最近一个月的实际用量选档 |
+| 不限时流量包 | 100GB ¥25，200GB ¥45，均为一次性付款 | 只在出差或主力线路中断时用，剩余流量可留到下次 |
+| 独享住宅家宽 | ¥100/月起，按地区和配置报价 | 需要指定地区的独享双 ISP 出口时，通过工单确认方案 |
+
+同样用掉 100GB，如果集中在一个月，入门月付只需 ¥9.88。如果分散在三个计费周期、每期都要用，连续月付合计 ¥29.64，选 ¥25 的不限时包可以省 ¥4.64。
 
 ---
 
@@ -541,13 +530,14 @@
 
 - **控制每月支出**：特朗普云 ¥15 含 110GB，不限设备；快雷GO 小包折后 ¥18 含 150GB，限 2 台。选哪家取决于用量和同时连接的设备数。
 - **每月约用 200GB，还想看 Emby**：红杏云、糖果云和乌龟加速的入门档原价都是 ¥28.80，用码后都是 ¥23.04。糖果云标注 500Mbps，乌龟加速已恢复 IEPL，红杏云可另购办公白名单用的固定住宅 IP。
-- **只想留一个备用**：先看一次要付多少钱。快雷GO 的 300GB 不限时包原价 ¥139，三家 3000GB 不限时包原价均为 ¥498.80；低频使用未必需要买到 3000GB。也可在[性价比机场合集](https://jichangclub.com/xingjiabijichang/)里按设备和流量额度比较。
+- **只想留一个备用**：先看一次要付多少钱。[飞喵云](#feimiaoyun)的 100GB 不限时包一次付 ¥25。快雷GO 的 300GB 不限时包原价 ¥139，三家 3000GB 不限时包原价均为 ¥498.80；低频使用未必需要买到 3000GB。也可在[性价比机场合集](https://jichangclub.com/xingjiabijichang/)里按设备和流量额度比较。
 
 更多：[指纹浏览器推荐](https://github.com/Abao130/AntidetectBrowser)·[VPS推荐](https://github.com/Abao130/VPStuijian)·[排行榜](https://jcrank.com/rankings/all)
 ---
 
 <span id="update"></span>
 ## 📌 更新记录
+- 2026-12-08：新增飞喵云套餐对比，补充月付与不限时流量包的成本算例。
 - 2026-11-30：更新红杏云、特朗普云、快雷GO、糖果云和乌龟加速的套餐与折扣，补充红杏云独享住宅 IP 的月租、首购和续费规则。
 - 2026-07-20：更新机场
 - 2026-07-02：更新节点
@@ -558,7 +548,7 @@
 - 2026-04-23：更新M78星云、[宝可梦加速器](https://baokemengjiasu.top/)优惠码
 - 2026-04-23：更新红杏云信息
 - 2026-04-20：更新快雷GO价格信息
-- 2026-04-17：新增 SSRDOG 机场介绍；更新万达云最新套餐价格
+- 2026-04-17：新增 SSRDOG 机场介绍
 - 2026-04-16：新增官网备用地址
 - 2026-04-15：全新发布 2026 年性价比机场推荐指南，收录并整理了市面上优质的一元机场、便宜机场和低价梯子，新增 cocoduck 等高性价比选项。
 
